@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='dark'] {
+  --bg: 10 13 20;
+  --surface: 15 19 29;
+  --surface-2: 21 26 39;
+  --edge: 33 39 56;
+  --ink: 234 237 245;
+  --muted: 148 157 181;
+  --accent-blue: 92 141 255;
+  --accent-violet: 155 123 255;
+}
+
+[data-theme='light'] {
+  --bg: 247 248 251;
+  --surface: 255 255 255;
+  --surface-2: 240 242 247;
+  --edge: 224 227 236;
+  --ink: 18 21 28;
+  --muted: 91 98 114;
+  --accent-blue: 62 111 224;
+  --accent-violet: 124 92 224;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  @apply bg-bg text-ink font-body antialiased;
+}
+
+::selection {
+  background: rgb(var(--accent-violet) / 0.35);
+}
+
+.section {
+  @apply mx-auto max-w-content px-6 md:px-10 py-20 md:py-28;
+}
+
+.eyebrow {
+  @apply font-mono text-[13px] text-muted;
+}
+
+.focus-ring {
+  @apply outline-none focus-visible:ring-2 focus-visible:ring-blue focus-visible:ring-offset-2 focus-visible:ring-offset-bg rounded-sm;
+}
