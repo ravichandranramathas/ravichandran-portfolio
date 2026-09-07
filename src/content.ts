@@ -14,7 +14,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/ravichandran-r-831646206',
   github: 'https://github.com/ravichandranramathas',
   twitter: 'https://x.com/RaviChan239',
-  whatsapp: 'https://wa.me/919360511588?text=' + encodeURIComponent('Hi, I am Ravi. How can I help you?'),
+  whatsapp: 'https://wa.me/919360511588?text=' + encodeURIComponent('Hi Ravi, I came across your portfolio and would like to connect.'),
   resumeUrl: '/resume.pdf',
 }
 
