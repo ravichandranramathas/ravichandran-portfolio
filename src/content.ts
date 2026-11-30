@@ -15,7 +15,7 @@ export const profile = {
   github: 'https://github.com/ravichandranramathas',
   twitter: 'https://x.com/RaviChan239',
   whatsapp: 'https://wa.me/919360511588?text=' + encodeURIComponent('Hi Ravi, I came across your portfolio and would like to connect.'),
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/RAVICHANDRAN_R.pdf',
 }
 
 export const about = {
